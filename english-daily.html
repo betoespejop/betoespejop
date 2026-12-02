@@ -1,0 +1,160 @@
+<title>English Daily Log</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+/* Layout: one narrow reading column; each day is a dated entry, newest first. */
+:root {
+  --bg: #f3f6f5;
+  --surface: #ffffff;
+  --fg: #17241f;
+  --muted: #55665f;
+  --line: #d6e0dc;
+  --accent: #0b6e69;      /* eucalyptus teal */
+  --accent-soft: #dcefec;
+  --sun: #b4560c;         /* ochre for irregular */
+  --sun-soft: #fbe9d9;
+  --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f1614; --surface: #17211e; --fg: #e6efeb; --muted: #9db0a8; --line: #2a3a35;
+  --accent: #5cc7bf; --accent-soft: #163a37; --sun: #f0a467; --sun-soft: #3b2614; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0f1614; --surface: #17211e; --fg: #e6efeb; --muted: #9db0a8; --line: #2a3a35;
+  --accent: #5cc7bf; --accent-soft: #163a37; --sun: #f0a467; --sun-soft: #3b2614; color-scheme: dark }
+
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 17px; line-height: 1.6; }
+.wrap { max-width: 760px; margin: 0 auto; padding-block: 40px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header h1 { font-family: var(--display); font-weight: 800; font-size: clamp(2rem, 6vw, 2.8rem); line-height: 1.05; margin: 0 0 8px; text-wrap: balance; }
+header p { color: var(--muted); margin: 0; max-width: 60ch; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 8px; }
+nav a { font-size: .85rem; color: var(--accent); background: var(--accent-soft); padding: 4px 10px; border-radius: 999px; text-decoration: none; font-variant-numeric: tabular-nums; }
+nav a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.day { margin-top: 48px; display: grid; gap: 20px; }
+.day-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; border-bottom: 2px solid var(--fg); padding-bottom: 6px; }
+.day-head h2 { font-family: var(--display); font-weight: 800; font-size: 1.6rem; margin: 0; }
+.day-head time { color: var(--muted); font-variant-numeric: tabular-nums; }
+.tag { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; color: var(--accent); }
+.tag.irr { color: var(--sun); }
+
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 20px; min-width: 0; }
+.card h3 { font-family: var(--display); font-weight: 800; font-size: 1.5rem; margin: 2px 0 4px; }
+.forms { font-family: var(--display); font-weight: 600; color: var(--muted); margin: 0 0 10px; }
+.meaning { margin: 0 0 10px; }
+.tip { background: var(--accent-soft); border-radius: 8px; padding: 10px 14px; margin: 12px 0; font-size: .95rem; }
+.card.irr .tip { background: var(--sun-soft); }
+.tbl { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+th, td { text-align: left; padding: 8px 10px; border-top: 1px solid var(--line); vertical-align: top; }
+th { font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); border-top: 0; }
+td:first-child { white-space: nowrap; color: var(--muted); }
+b { color: var(--accent); }
+.card.irr b { color: var(--sun); }
+.uses { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.uses li { border-top: 1px solid var(--line); padding-top: 10px; }
+.uses .ctx { display: block; font-size: .85rem; color: var(--muted); }
+details { margin-top: 4px; }
+summary { cursor: pointer; font-weight: 700; color: var(--accent); }
+.quiz { margin: 8px 0 0; padding-left: 20px; }
+.quiz li { margin-bottom: 6px; }
+.ans { color: var(--muted); font-style: italic; }
+.older ul { margin: 6px 0 0; padding-left: 20px; }
+footer { margin-top: 56px; color: var(--muted); font-size: .85rem; }
+</style>
+
+<div class="wrap">
+<header>
+  <h1>English Daily Log</h1>
+  <p>Un phrasal verb y dos verbos nuevos cada día, pensados para la vida diaria en Australia. El día más reciente aparece primero.</p>
+  <nav aria-label="Days">
+    <a href="#d2026-12-02">2 Dec 2026</a>
+    <a href="#d2026-11-11">11 Nov 2026</a>
+  </nav>
+</header>
+
+<!-- NEW DAYS GO BELOW THIS LINE -->
+
+<section class="day" id="d2026-12-02">
+  <div class="day-head"><h2>Day 2</h2><time datetime="2026-12-02">Wednesday, 2 December 2026</time></div>
+
+  <article class="card">
+    <span class="tag">Phrasal verb</span>
+    <h3>pick up</h3>
+    <p class="meaning">Tip: <em>pick</em> (take) + <em>up</em> (toward you) = you take something or someone <strong>with you</strong>. You can put the object in the middle: “pick <b>me</b> up”, “pick <b>it</b> up”.</p>
+    <ul class="uses">
+      <li><span class="ctx">1. Collect someone or something (driving, school, shops)</span>“Can you <b>pick me up</b> from the station at 6?”</li>
+      <li><span class="ctx">2. Lift something from the floor (home, park, beach)</span>“Please <b>pick up</b> your rubbish.”</li>
+      <li><span class="ctx">3. Learn without classes (work, friends, travel)</span>“I’m <b>picking up</b> a lot of Aussie slang at work.”</li>
+      <li><span class="ctx">4. Answer the phone</span>“I called her, but she didn’t <b>pick up</b>.”</li>
+    </ul>
+  </article>
+
+  <article class="card irr">
+    <span class="tag irr">Irregular verb</span>
+    <h3>take</h3>
+    <p class="forms">take · took · taken · taking</p>
+    <p class="meaning"><strong>Meaning:</strong> to carry or go with something or someone; to use transport; to need time.</p>
+    <div class="tbl"><table>
+      <tr><th>Tense</th><th>Example</th></tr>
+      <tr><td>Present simple</td><td>I <b>take</b> the train to work every day.</td></tr>
+      <tr><td>Present continuous</td><td>I’m <b>taking</b> the bus today.</td></tr>
+      <tr><td>Past simple</td><td>I <b>took</b> the ferry to Manly yesterday.</td></tr>
+      <tr><td>Present perfect</td><td>I <b>have taken</b> this train many times.</td></tr>
+      <tr><td>Future (will)</td><td>I <b>will take</b> an umbrella. It looks like rain.</td></tr>
+    </table></div>
+    <p class="tip">Memory trick: <strong>take – took – taken</strong> follows the same pattern as <strong>shake – shook – shaken</strong>. Useful phrase: “It <b>takes</b> 20 minutes to get to the city.”</p>
+  </article>
+
+  <article class="card">
+    <span class="tag">Regular verb</span>
+    <h3>book</h3>
+    <p class="forms">book · booked · booked · booking</p>
+    <p class="meaning"><strong>Meaning:</strong> to reserve something in advance, like a table, a flight or a doctor’s appointment.</p>
+    <div class="tbl"><table>
+      <tr><th>Tense</th><th>Example</th></tr>
+      <tr><td>Present simple</td><td>I usually <b>book</b> my GP appointments online.</td></tr>
+      <tr><td>Present continuous</td><td>I’m <b>booking</b> a table for Friday night.</td></tr>
+      <tr><td>Past simple</td><td>I <b>booked</b> a table for two at 7.</td></tr>
+      <tr><td>Present perfect</td><td>Have you <b>booked</b> your flight home yet?</td></tr>
+      <tr><td>Future (will)</td><td>I’ll <b>book</b> the tickets tonight.</td></tr>
+    </table></div>
+    <p class="tip">Pronunciation: <strong>booked</strong> has one syllable, /bʊkt/. It ends with a “t” sound, not “book-ed”.</p>
+  </article>
+
+  <details>
+    <summary>Quick practice (tap to show answers)</summary>
+    <ol class="quiz">
+      <li>My friend will ___ me ___ at the airport. <span class="ans">pick … up</span></li>
+      <li>Yesterday I ___ the 7am train. <span class="ans">took</span></li>
+      <li>Have you ___ a table for tonight? <span class="ans">booked</span></li>
+    </ol>
+  </details>
+</section>
+
+<section class="day older" id="d2026-11-11">
+  <div class="day-head"><h2>Day 1</h2><time datetime="2026-11-11">Wednesday, 11 November 2026</time></div>
+  <article class="card">
+    <span class="tag">Phrasal verbs</span>
+    <ul>
+      <li><strong>run out (of)</strong>: use all of something. “We’ve <b>run out of</b> milk.”</li>
+      <li><strong>figure out</strong>: understand or solve. “I can’t <b>figure out</b> how to top up my Opal card.”</li>
+      <li><strong>catch up (with)</strong>: meet a friend and talk. “Let’s <b>catch up</b> for a coffee this weekend.”</li>
+    </ul>
+  </article>
+  <article class="card">
+    <span class="tag">Verbs</span>
+    <div class="tbl"><table>
+      <tr><th>Verb</th><th>Past</th><th>Participle</th><th>Example</th></tr>
+      <tr><td>bring (irr.)</td><td>brought</td><td>brought</td><td>I <b>brought</b> my lunch from home.</td></tr>
+      <tr><td>pay (irr.)</td><td>paid</td><td>paid</td><td>Have you <b>paid</b> the rent yet?</td></tr>
+      <tr><td>rent (reg.)</td><td>rented</td><td>rented</td><td>We <b>rented</b> a car for the road trip.</td></tr>
+      <tr><td>apply (reg.)</td><td>applied</td><td>applied</td><td>I <b>applied</b> for three jobs this week.</td></tr>
+    </table></div>
+  </article>
+</section>
+
+<footer>Se actualiza automáticamente en cada lección diaria. Palabras ya vistas: run out, figure out, catch up, pick up, bring, pay, rent, apply, take, book.</footer>
+</div>
