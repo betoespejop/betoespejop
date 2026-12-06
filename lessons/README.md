@@ -4,9 +4,9 @@ Todas las lecciones diarias en un solo lugar (la más reciente primero).
 
 ---
 
-#### Daily English – 2026-12-06
+## Daily English – 2026-12-06
 
-#### Phrasal verb: Pick up
+### Phrasal verb: Pick up
 
 **Meaning:** to lift or collect something/someone; also to learn something without studying it formally.
 
@@ -23,7 +23,7 @@ Todas las lecciones diarias en un solo lugar (la más reciente primero).
 
 💡 Tip to remember: *pick* = choose/take + *up* = upwards → you take something **up** and bring it with you.
 
-#### Verbs
+### Verbs
 
 | Verb | Type | Present | Past simple | Past participle | -ing |
 |------|------|---------|-------------|-----------------|------|
@@ -48,14 +48,14 @@ Todas las lecciones diarias en un solo lugar (la más reciente primero).
 
 💡 Regular = just add **-ed** → cook**ed** (pronounced /kʊkt/, with a "t" sound).
 
-#### Mini-story (all together)
+### Mini-story (all together)
 "After work I **picked up** some vegetables at the market. I **bought** carrots and potatoes, and then I **cooked** a big soup for my flatmates."
 
 ---
 
-#### Daily English – 2026-11-11
+## Daily English – 2026-11-11
 
-#### Phrasal verbs
+### Phrasal verbs
 
 #### 1. Run out (of)
 **Meaning:** to use all of something so there's none left.
@@ -78,7 +78,7 @@ Todas las lecciones diarias en un solo lugar (la más reciente primero).
 - "It was great to catch up with you!" (a)
 - "I missed two classes, so I need to catch up." (b)
 
-#### Verbs
+### Verbs
 
 | Verb | Type | Past simple | Past participle | -ing |
 |------|------|-------------|-----------------|------|
