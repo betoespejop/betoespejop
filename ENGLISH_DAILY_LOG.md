@@ -4,6 +4,51 @@ All daily lessons in one place (newest first).
 
 ---
 
+# Daily English – 2026-12-08
+
+## Phrasal verb: Put on
+**Meaning:** to dress yourself in clothes, or to put something on your body (sunscreen, shoes, glasses). Also: to switch on (music, the kettle, the TV).
+**Context:** getting dressed, the beach and the sun, cooking at home, relaxing.
+**Easy to remember:** *put* (place) + *on* (on your body) = put it **on you**. The opposite is **take off**.
+
+- "**Put on** some sunscreen – the UV is really high today." (on your body)
+- "It's cold tonight, **put** a jumper **on**." (clothes – Aussies say *jumper*, not *sweater*)
+- "Can you **put** the kettle **on**? Let's have a cuppa." (switch on)
+- "I **put on** some music while I cook." (play music)
+- Object in the middle is fine: "Put it on" / "Put your shoes on."
+
+## Verbs
+
+| Verb | Type | Present | Past simple | Past participle | -ing |
+|------|------|---------|-------------|-----------------|------|
+| hear | irregular | hear / hears | heard | heard | hearing |
+| enjoy | regular | enjoy / enjoys | enjoyed | enjoyed | enjoying |
+
+### hear (irregular) – to notice sounds with your ears (ES: *oír, escuchar*)
+- Present simple: "I **hear** the birds every morning."
+- Present continuous: "Sorry, I'm not **hearing** you well – bad signal." (informal, phone calls)
+- Past simple: "Did you **hear** that? I **heard** a noise outside."
+- Present perfect: "Have you **heard** the news? Our boss is leaving."
+- Future: "You **will hear** the announcement before the train stops."
+- Tip: *hear → heard* — just add **d** ("herd"). *Hear* = sound comes to you; *listen* = you pay attention.
+
+### enjoy (regular) – to like doing something; to have a good time (ES: *disfrutar*)
+- Present simple: "I **enjoy** walking along the beach after work."
+- Present continuous: "I'm really **enjoying** my English classes."
+- Past simple: "We **enjoyed** the barbecue on Saturday."
+- Present perfect: "Have you **enjoyed** your time in Australia so far?"
+- Future: "You'**ll enjoy** this café – the coffee is great."
+- Tip: regular → add **-ed**: enjoy → enjoyed. After *enjoy* use **-ing**: "I enjoy cook**ing**". Common phrase: "**Enjoy!**" / "Enjoy your meal!"
+
+## Mini practice (try it!)
+1. It's sunny – don't forget to ______ your hat ______. (put on)
+2. Last night I ______ a strange noise. (hear)
+3. Did you ______ the party? (enjoy)
+
+*Answers: 1. put … on · 2. heard · 3. enjoy*
+
+---
+
 # Daily English – 2026-12-07
 
 ## Phrasal verb: Sort out
