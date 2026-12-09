@@ -3,6 +3,51 @@
 All daily lessons in one place (newest first).
 
 ---
+# Daily English – 2026-12-09
+
+## Phrasal verb: Wake up
+**Meaning:** to stop sleeping (yourself), or to make another person stop sleeping.
+**Context:** your morning routine, alarms, work shifts, living with housemates, travel.
+**Easy to remember:** *wake* + *up* = your eyes go **up** (open). The opposite is **go to sleep / fall asleep**. Don't confuse it with **get up** = leave the bed.
+
+- "I **wake up** at 6 every day for work." (routine)
+- "I **woke up** late and missed the bus!" (past)
+- "Please **wake** me **up** at 7 – I have a job interview." (wake another person – object in the middle)
+- "Shh! Don't **wake** the baby **up**."
+- "I **woke up**, checked my phone, and **got up** ten minutes later." (wake up ≠ get up)
+
+## Verbs
+
+| Verb | Type | Present | Past simple | Past participle | -ing |
+|------|------|---------|-------------|-----------------|------|
+| think | irregular | think / thinks | thought | thought | thinking |
+| watch | regular | watch / watches | watched | watched | watching |
+
+### think (irregular) – to have an idea or opinion; to use your mind (ES: *pensar, creer*)
+- Present simple: "I **think** Melbourne is more expensive than Brisbane."
+- Present continuous: "I'm **thinking** about moving to a new place." (= considering)
+- Past simple: "I **thought** the shop was open, but it was closed."
+- Present perfect: "Have you **thought** about your plans for Christmas?"
+- Future: "I'**ll think** about it and tell you tomorrow."
+- Tip: *think → thought* (sounds like "thot"). Same pattern as *buy → bought, bring → brought*. Very common: "I think so" / "I don't think so".
+
+### watch (regular) – to look at something for a period of time (ES: *mirar, ver*)
+- Present simple: "We **watch** the footy on Friday nights."
+- Present continuous: "Sorry, I can't talk – I'm **watching** a movie."
+- Past simple: "Last night I **watched** a show on Netflix."
+- Present perfect: "Have you **watched** the sunset at the beach? It's amazing."
+- Future: "I'**ll watch** your bag while you go to the toilet." (= take care of)
+- Tip: regular → add **-ed**: watch → watched (sounds like "watcht"). With *he/she* add **-es**: she watch**es**. *Watch* = something moving (TV, a game); *see* = just notice with your eyes.
+
+## Mini practice (try it!)
+1. What time did you ______ this morning? (wake up)
+2. I ______ you were at work yesterday. (think – past)
+3. She ______ TV every night. (watch)
+
+*Answers: 1. wake up · 2. thought · 3. watches*
+
+---
+
 
 # Daily English – 2026-12-08
 
