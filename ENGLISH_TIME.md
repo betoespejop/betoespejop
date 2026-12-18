@@ -4,6 +4,58 @@ Phrasal verbs + 2 verbos (1 irregular, 1 regular) cada día. Este archivo reúne
 
 ---
 
+## Daily English – 2026-12-19
+
+### Phrasal verb of the day: CHIP IN
+
+**Meaning:** to give a small amount of money (or help) together with other people, so you can pay for something as a group.
+**Context:** group gifts, shared bills, parties, a barbie, petrol on a road trip, housework in a share house.
+- "Let's all **chip in** $10 for the boss's Christmas present."
+- "Everyone **chipped in** for the pizza."
+- "If we all **chip in** for petrol, the road trip will be cheap."
+- "Can you **chip in** and help me clean the kitchen?"
+
+💡 Easy trick: imagine everyone putting a little **chip** (coin) **in** the jar → chip in.
+Pattern: **chip in + amount** / **chip in for + thing** ("chip in for the cake").
+
+### Verbs of the day
+
+### 1. GIVE (irregular)
+**Meaning:** to let someone have something; to hand something to someone.
+
+| Base | Past simple | Past participle | -ing |
+|------|-------------|-----------------|------|
+| give | gave | given | giving |
+
+- Present: "I always **give** my mum a call on Sundays."
+- Past: "My flatmate **gave** me a bottle of wine for Christmas."
+- Present perfect: "Have you **given** your Secret Santa gift yet?"
+- Continuous: "I'm **giving** my old bike to a friend."
+- Future: "I **will give** you the money tomorrow."
+
+### 2. WRAP (regular)
+**Meaning:** to cover something with paper or material (e.g. a present, food).
+⚠️ Spelling: double the **p** → wrapped, wrapping.
+
+| Base | Past simple | Past participle | -ing |
+|------|-------------|-----------------|------|
+| wrap | wrapped | wrapped | wrapping |
+
+- Present: "I **wrap** my sandwiches in paper for work."
+- Past: "I **wrapped** all the presents last night."
+- Present perfect: "Have you **wrapped** the gifts yet?"
+- Continuous: "She's **wrapping** presents in the lounge room."
+- Future: "I **will wrap** it after dinner."
+
+### Put it together 🇦🇺
+"We all **chipped in** $20, bought a speaker, **wrapped** it, and **gave** it to our English teacher. She loved it!"
+
+### Mini practice (answer in your head)
+1. What present have you **given** someone this year?
+2. Have you ever **chipped in** for a group gift? What was it?
+
+---
+
 ## Daily English – 2026-12-17
 
 ### Phrasal verb of the day: END UP
