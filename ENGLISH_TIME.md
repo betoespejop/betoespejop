@@ -4,6 +4,63 @@ Phrasal verbs + 2 verbos (1 irregular, 1 regular) cada día. Este archivo reúne
 
 ---
 
+## Daily English – 2026-12-20
+
+### Phrasal verb of the day: WIND DOWN
+
+**Pronunciation:** "wind" rhymes with "find" → /waɪnd/ (not like the wind that blows!).
+**Forms:** wind down – wound down – wound down – winding down
+
+**Meaning:**
+1. To relax and rest after a busy or stressful time.
+2. To slowly finish or get quieter (a business, a party, the year).
+
+**Context:** after work, at the end of the week, holidays, the end of the year, a party finishing.
+- "After work I **wind down** with a walk on the beach." (relax)
+- "How do you **wind down** at the weekend?" (relax)
+- "Things are **winding down** at work before Christmas." (getting quieter)
+- "The party **wound down** around midnight." (slowly finished)
+
+💡 Easy trick: think of an old toy or clock that you **wind** up — then it slowly runs **down** and stops. Your body does the same after a busy day → wind down.
+
+### Verbs of the day
+
+### 1. EAT (irregular)
+**Meaning:** to put food in your mouth and swallow it.
+
+| Base | Past simple | Past participle | -ing |
+|------|-------------|-----------------|------|
+| eat | ate | eaten | eating |
+
+- Present: "I usually **eat** breakfast at 7."
+- Past: "We **ate** fish and chips at the beach yesterday."
+- Present perfect: "Have you ever **eaten** a pavlova?"
+- Continuous: "Sorry, I can't talk – I'm **eating** lunch."
+- Future: "We **will eat** prawns on Christmas Day."
+
+### 2. CELEBRATE (regular)
+**Meaning:** to do something special and fun for an important day or a good event.
+⚠️ Spelling: ends in **e** → just add **d** (celebrated) and drop the e for -ing (celebrating).
+
+| Base | Past simple | Past participle | -ing |
+|------|-------------|-----------------|------|
+| celebrate | celebrated | celebrated | celebrating |
+
+- Present: "Australians **celebrate** Christmas in summer."
+- Past: "We **celebrated** my birthday at a pub in the city."
+- Present perfect: "I've never **celebrated** Christmas at the beach before!"
+- Continuous: "We're **celebrating** New Year's Eve at the Harbour."
+- Future: "We **will celebrate** when you pass your English test."
+
+### Put it together 🇦🇺
+"On Christmas Day we **celebrated** at the beach, **ate** way too many prawns, and then **wound down** with a nap under a tree."
+
+### Mini practice (answer in your head)
+1. How do you usually **wind down** after a long day?
+2. What did you **eat** last night? How will you **celebrate** New Year's Eve?
+
+---
+
 ## Daily English – 2026-12-19
 
 ### Phrasal verb of the day: CHIP IN
